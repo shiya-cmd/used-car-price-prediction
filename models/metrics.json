@@ -1,0 +1,28 @@
+{
+  "best_model": "Extra Trees",
+  "rows_used": 6923,
+  "train_rows": 5538,
+  "test_rows": 1385,
+  "features": [
+    "brand",
+    "model",
+    "year",
+    "km_driven",
+    "mileage",
+    "engine_cc",
+    "max_power_bhp",
+    "seats",
+    "fuel",
+    "seller_type",
+    "transmission",
+    "owner"
+  ],
+  "cv_folds": 5,
+  "selection_metric": "mean cross-validation MAE",
+  "target_unit": "INR",
+  "metrics": {
+    "mae": 79044.32808542444,
+    "rmse": 167848.92767200817,
+    "r2": 0.9121041395087146
+  }
+}
